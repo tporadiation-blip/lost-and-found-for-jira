@@ -38,7 +38,7 @@ On the classic dashboard press **Save** in the gadget. On the new dashboard the 
 - **Dates follow your Jira time zone,** shown under the chart. A period such as a week runs from its first day at midnight to the next period's first day.
 - **Queries must be bounded.** Jira does not count queries that search everything. Add a restriction such as `project = KEY`.
 - Counts come from Jira's approximate count service. They are estimates and can briefly lag behind very recent changes.
-- If a period cannot be counted, the line is broken there, running totals stop, and the totals are marked with "+" because the real numbers are higher.
+- If a period cannot be counted, the line is broken there, running totals stop, and the affected total is marked with "+" because the real number may be higher.
 - **What others can see.** The title and query are saved on the dashboard, so everyone who can see the dashboard can see them, and everyone who can edit it can change them. Keep confidential details out of them.
 - **License.** If the app's license is not active, the gadget shows a notice instead of the chart.
 - The gadget follows your Jira language (English or Japanese) and your light or dark theme.
@@ -54,7 +54,7 @@ _Last updated: 2026-12-01_
 ### What the app stores
 Nothing of its own: the app has no database and no storage. The settings you choose (title, JQL query, grouping, number of periods, cumulative and refresh choices) are saved by Jira as the gadget's configuration on your dashboard, inside your Atlassian site. They are deleted when the gadget or the dashboard is deleted.
 
-Whatever people type into the title or query is saved as written. If a query names a person (for example `assignee = <account ID>`) or the title contains a name, that text is part of the dashboard's configuration and is visible to everyone who can see the dashboard. Please keep confidential or personal details out of the title and query.
+Whatever people type into the title or query is saved as entered (only spaces and line breaks are tidied and very long text is shortened). If a query names a person (for example `assignee = <account ID>`) or the title contains a name, that text is part of the dashboard's configuration and is visible to everyone who can see the dashboard. Please keep confidential or personal details out of the title and query.
 
 ### What the app reads
 When the dashboard is shown, the app asks Jira how many issues of the query were created and resolved in each period, and when you edit, it asks Jira to check the query and to list projects. This happens in the viewer's browser, as that viewer, through Atlassian's own interfaces, so Jira's permissions apply. The app reads only numbers of matching issues, never their contents, and it does not read or store profile data such as names or email addresses. The viewer's Jira time zone, provided by Atlassian, is used only to decide where each day, week or month begins.
@@ -63,7 +63,7 @@ When the dashboard is shown, the app asks Jira how many issues of the query were
 No analytics, no tracking, no cookies, no data sent to any server outside Atlassian.
 
 ### Permissions the app asks for
-- `read:jira-work`: count the issues of the query in each period, check the query, and list projects. The app never changes anything in Jira.
+- `read:jira-work`: count the issues of the query in each period, check the query, and list projects. The app never creates or changes issues; the only thing saved is the gadget's own settings on the dashboard, when someone edits it.
 
 ### Contact
 Questions about privacy: **t.p.o.radiation@gmail.com**
