@@ -51,7 +51,7 @@ _Last updated: 2026-12-01_
 ### What the app stores
 Nothing of its own: the app has no database and no storage. The cards you set up (titles, JQL queries, colour settings, refresh choice) are saved by Jira as the gadget's configuration on your dashboard, inside your Atlassian site. They are deleted when the gadget or the dashboard is deleted.
 
-Whatever people type into a title or query is saved as written. If a query names a person (for example `assignee = <account ID>`) or a title contains a name, that text is part of the dashboard's configuration and is visible to everyone who can see the dashboard. Please keep confidential or personal details out of titles and queries.
+Whatever people type into a title or query is saved as entered (only spaces and line breaks are tidied and very long text is shortened). If a query names a person (for example `assignee = <account ID>`) or a title contains a name, that text is part of the dashboard's configuration and is visible to everyone who can see the dashboard. Please keep confidential or personal details out of titles and queries.
 
 ### What the app reads
 When the dashboard is shown, the app asks Jira how many issues match each card's query, and when you edit, it asks Jira to check the queries and to list projects for the starting points. This happens in the viewer's browser, as that viewer, through Atlassian's own interfaces, so Jira's permissions apply. The app reads only the number of matching issues, never their contents, and it does not read or store profile data such as names or email addresses.
@@ -60,7 +60,7 @@ When the dashboard is shown, the app asks Jira how many issues match each card's
 No analytics, no tracking, no cookies, no data sent to any server outside Atlassian.
 
 ### Permissions the app asks for
-- `read:jira-work`: count the issues that match a card's query, check queries, and list projects for the starting points. The app never changes anything in Jira.
+- `read:jira-work`: count the issues that match a card's query, check queries, and list projects for the starting points. The app never creates or changes issues; the only thing saved is the gadget's own settings on the dashboard, when someone edits it.
 
 ### Contact
 Questions about privacy: **t.p.o.radiation@gmail.com**
