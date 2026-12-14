@@ -63,12 +63,26 @@ No analytics, no tracking, no cookies, no data sent to any server outside Atlass
 - `write:jira-work`: save the checklist that a user changes. The app changes nothing else on an issue.
 
 ### Contact
-Questions about privacy: **t.p.o.radiation@gmail.com**
+Questions about privacy: **support@hop-apps.com**
 
 ---
 
 ## Support
 
-Email **t.p.o.radiation@gmail.com**. Replies are sent in English or Japanese, usually within two business days.
+Email **support@hop-apps.com**. Replies are sent in English or Japanese, usually within two business days (48 hours).
 
 Please include your Jira site address, what you did, and what you expected to happen. Do not send passwords or API tokens.
+
+### Service level agreement
+
+| | |
+|---|---|
+| Support email | **support@hop-apps.com** |
+| Security issues | **security@hop-apps.com** (we acknowledge security reports within 48 hours) |
+| Support hours | Monday to Friday, 10:00–18:00 Japan time (JST, UTC+9), excluding Japanese public holidays and December 29 – January 3 |
+| Target first response | Within 48 hours (2 business days) |
+| Languages | English and Japanese |
+
+The app runs on Atlassian Forge, so its availability follows the Atlassian Cloud platform. There is no separate uptime guarantee.
+
+Provided by HoP, remix Nihonbashi 6F, 2-16-4 Nihonbashi, Chuo-ku, Tokyo 103-0027, Japan.
