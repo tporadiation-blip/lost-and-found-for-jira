@@ -1,6 +1,6 @@
 # Lost and Found for Jira
 
-> Also from the same developer: [Quick Diagrams for Jira](quick-diagrams.md), [Quick Checklist for Jira](quick-checklist.md), [Quick Estimate: Planning Poker for Jira](quick-estimate.md), [Quick KPI Cards for Jira](quick-kpi-cards.md), [Quick Trend Chart for Jira](quick-trend-chart.md), [Quick Breakdown Chart for Jira](quick-breakdown-chart.md), [Quick Time in Status for Jira](quick-time-in-status.md) and [Quick OKR for Jira](quick-okr.md) (user guides, privacy policies and support).
+> Also from the same developer: [Quick Diagrams for Jira](quick-diagrams.md), [Quick Checklist for Jira](quick-checklist.md), [Quick Estimate: Planning Poker for Jira](quick-estimate.md), [Quick KPI Cards for Jira](quick-kpi-cards.md), [Quick Trend Chart for Jira](quick-trend-chart.md), [Quick Breakdown Chart for Jira](quick-breakdown-chart.md), [Quick Time in Status for Jira](quick-time-in-status.md), [Quick OKR for Jira](quick-okr.md) and [Quick Status for Confluence](quick-status.md) (user guides, privacy policies and support).
 
 A recycle bin for Jira Cloud. When an issue is deleted, a copy is kept so a Jira admin can read it and bring it back.
 
